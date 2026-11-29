@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T08:57:16+00:00",
+ "fetched_at": "2026-11-29T08:51:44+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -12,8 +12,8 @@
    "name": "Davis Allen",
    "pos": "TE",
    "team": "LAR",
-   "injury_status": "Questionable",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "10220": {
    "name": "Will Mallory",
@@ -40,8 +40,8 @@
    "name": "Andrei Iosivas",
    "pos": "WR",
    "team": "CIN",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "10232": {
    "name": "Michael Wilson",
@@ -246,20 +246,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "12472": {
-   "name": "Raheim Sanders",
-   "pos": "RB",
-   "team": "CLE",
-   "injury_status": "IR",
-   "status": "Inactive"
-  },
-  "12473": {
-   "name": "Mitchell Evans",
-   "pos": "TE",
-   "team": "CAR",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "12480": {
    "name": "Moliki Matavao",
    "pos": "TE",
@@ -329,13 +315,6 @@
    "team": "SEA",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "12526": {
-   "name": "Tetairoa McMillan",
-   "pos": "WR",
-   "team": "CAR",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "12529": {
    "name": "TreVeyon Henderson",
@@ -659,13 +638,6 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
-  "2505": {
-   "name": "Darren Waller",
-   "pos": "TE",
-   "team": "CAR",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "3271": {
    "name": "Tyler Higbee",
    "pos": "TE",
@@ -810,8 +782,8 @@
    "name": "A.J. Brown",
    "pos": "WR",
    "team": "NE",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "5927": {
    "name": "Terry McLaurin",
@@ -1036,13 +1008,6 @@
    "team": "BUF",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "7694": {
-   "name": "Tommy Tremble",
-   "pos": "TE",
-   "team": "CAR",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "7757": {
    "name": "Ben Skowronek",
