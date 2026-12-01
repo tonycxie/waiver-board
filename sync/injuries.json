@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T09:57:03+00:00",
+ "fetched_at": "2026-12-01T03:56:46+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -308,13 +308,6 @@
    "team": "HOU",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "12485": {
-   "name": "Tez Johnson",
-   "pos": "WR",
-   "team": "TB",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "12486": {
    "name": "Dillon Gabriel",
@@ -645,6 +638,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13415": {
+   "name": "Haynes King",
+   "pos": "QB",
+   "team": "CAR",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13417": {
    "name": "De'Zhaun Stribling",
    "pos": "WR",
@@ -743,6 +743,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "13670": {
+   "name": "Harrison Wallace III",
+   "pos": "WR",
+   "team": "ARI",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "13712": {
    "name": "Hayden Large",
    "pos": "TE",
@@ -817,7 +824,7 @@
    "name": "Deshaun Watson",
    "pos": "QB",
    "team": "CLE",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "4054": {
@@ -1002,6 +1009,13 @@
    "injury_status": null,
    "status": "Inactive"
   },
+  "6185": {
+   "name": "Easton Stick",
+   "pos": "QB",
+   "team": "TB",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "6453": {
    "name": "D.J. Montgomery",
    "pos": "WR",
@@ -1118,13 +1132,6 @@
    "name": "DeVonta Smith",
    "pos": "WR",
    "team": "PHI",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "7531": {
-   "name": "Feleipe Franks",
-   "pos": "TE",
-   "team": "CAR",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -1267,6 +1274,13 @@
    "team": "IND",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "8150": {
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "team": "LAR",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "8151": {
    "name": "Kenneth Walker III",
