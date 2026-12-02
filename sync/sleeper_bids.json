@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T15:11:11+00:00",
+ "fetched_at": "2026-12-02T22:49:15+00:00",
  "leagues": {
   "1312106378013192192": {
    "name": "Seattle Seacucks",
@@ -1231,6 +1231,104 @@
      "bid": 0,
      "roster_id": 7,
      "created": 1795021873989
+    },
+    {
+     "week": 12,
+     "player_id": "13322",
+     "bid": 11,
+     "roster_id": 9,
+     "created": 1796194339210
+    },
+    {
+     "week": 12,
+     "player_id": "11562",
+     "bid": 11,
+     "roster_id": 9,
+     "created": 1796194228317
+    },
+    {
+     "week": 12,
+     "player_id": "13285",
+     "bid": 2,
+     "roster_id": 8,
+     "created": 1796164344062
+    },
+    {
+     "week": 12,
+     "player_id": "BUF",
+     "bid": 1,
+     "roster_id": 3,
+     "created": 1796161419909
+    },
+    {
+     "week": 12,
+     "player_id": "LV",
+     "bid": 1,
+     "roster_id": 8,
+     "created": 1796153157310
+    },
+    {
+     "week": 12,
+     "player_id": "PHI",
+     "bid": 0,
+     "roster_id": 2,
+     "created": 1796142375889
+    },
+    {
+     "week": 12,
+     "player_id": "11577",
+     "bid": 0,
+     "roster_id": 2,
+     "created": 1796142084782
+    },
+    {
+     "week": 12,
+     "player_id": "8135",
+     "bid": 0,
+     "roster_id": 7,
+     "created": 1796106281549
+    },
+    {
+     "week": 12,
+     "player_id": "7526",
+     "bid": 0,
+     "roster_id": 7,
+     "created": 1796106258460
+    },
+    {
+     "week": 12,
+     "player_id": "12524",
+     "bid": 23,
+     "roster_id": 10,
+     "created": 1796093619853
+    },
+    {
+     "week": 12,
+     "player_id": "11834",
+     "bid": 9,
+     "roster_id": 11,
+     "created": 1796093576505
+    },
+    {
+     "week": 12,
+     "player_id": "6783",
+     "bid": 1,
+     "roster_id": 11,
+     "created": 1796093486001
+    },
+    {
+     "week": 12,
+     "player_id": "11628",
+     "bid": 0,
+     "roster_id": 5,
+     "created": 1796068305831
+    },
+    {
+     "week": 12,
+     "player_id": "CHI",
+     "bid": 3,
+     "roster_id": 1,
+     "created": 1795982359031
     },
     {
      "week": 12,
