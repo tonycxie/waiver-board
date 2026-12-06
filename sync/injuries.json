@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T09:12:44+00:00",
+ "fetched_at": "2026-12-06T08:57:02+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -33,7 +33,7 @@
    "name": "Jonathan Mingo",
    "pos": "WR",
    "team": "DAL",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "10232": {
@@ -173,8 +173,8 @@
    "name": "Jalen McMillan",
    "pos": "WR",
    "team": "TB",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "11623": {
    "name": "Jordan Whittington",
@@ -320,8 +320,8 @@
    "name": "RJ Harvey",
    "pos": "RB",
    "team": "DEN",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "12490": {
    "name": "Bhayshul Tuten",
@@ -343,13 +343,6 @@
    "team": "KC",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "12506": {
-   "name": "Harold Fannin Jr.",
-   "pos": "TE",
-   "team": "CLE",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "12508": {
    "name": "Jaxson Dart",
@@ -404,8 +397,8 @@
    "name": "Chimere Dike",
    "pos": "WR",
    "team": "TEN",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "12541": {
    "name": "Dont'e Thornton Jr.",
@@ -516,7 +509,7 @@
    "name": "Jadarian Price",
    "pos": "RB",
    "team": "SEA",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "13287": {
@@ -586,8 +579,8 @@
    "name": "Brenen Thompson",
    "pos": "WR",
    "team": "LAC",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "13392": {
    "name": "Jeff Caldwell",
@@ -673,13 +666,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "13726": {
-   "name": "Camden Brown",
-   "pos": "WR",
-   "team": "DAL",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "13890": {
    "name": "Michael Briscoe",
    "pos": "WR",
@@ -740,13 +726,6 @@
    "name": "David Njoku",
    "pos": "TE",
    "team": "LAC",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "4039": {
-   "name": "Cooper Kupp",
-   "pos": "WR",
-   "team": "SEA",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -1072,13 +1051,6 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
-  "7587": {
-   "name": "Dyami Brown",
-   "pos": "WR",
-   "team": "WAS",
-   "injury_status": "IR",
-   "status": "Inactive"
-  },
   "7593": {
    "name": "Trey Sermon",
    "pos": "RB",
@@ -1132,7 +1104,7 @@
    "name": "Jake Ferguson",
    "pos": "TE",
    "team": "DAL",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "8119": {
@@ -1146,8 +1118,8 @@
    "name": "Romeo Doubs",
    "pos": "WR",
    "team": "NE",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "8122": {
    "name": "Zonovan Knight",
@@ -1195,13 +1167,6 @@
    "name": "Christian Watson",
    "pos": "WR",
    "team": "GB",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "8183": {
-   "name": "Brock Purdy",
-   "pos": "QB",
-   "team": "SF",
    "injury_status": "Questionable",
    "status": "Active"
   },
