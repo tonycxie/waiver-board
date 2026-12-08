@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T09:54:58+00:00",
+ "fetched_at": "2026-12-08T03:01:49+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -733,7 +733,7 @@
    "name": "Seydou Traore",
    "pos": "TE",
    "team": "MIA",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "13435": {
@@ -938,6 +938,13 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "4464": {
+   "name": "Nick Mullens",
+   "pos": "QB",
+   "team": "SEA",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "4881": {
    "name": "Lamar Jackson",
@@ -1170,6 +1177,13 @@
    "injury_status": null,
    "status": "Inactive"
   },
+  "7204": {
+   "name": "Reggie Gilliam",
+   "pos": "RB",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "7567": {
    "name": "Kenny Gainwell",
    "pos": "RB",
@@ -1286,6 +1300,13 @@
    "name": "Jameson Williams",
    "pos": "WR",
    "team": "DET",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "8150": {
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "team": "LAR",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -1443,6 +1464,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "9501": {
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "9502": {
    "name": "Tank Dell",
    "pos": "WR",
@@ -1463,6 +1491,13 @@
    "team": "TEN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "9756": {
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "team": "MIN",
+   "injury_status": "Questionable",
+   "status": "Active"
   }
  }
 }
