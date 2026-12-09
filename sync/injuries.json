@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T03:01:49+00:00",
+ "fetched_at": "2026-12-09T00:09:05+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -733,8 +733,8 @@
    "name": "Seydou Traore",
    "pos": "TE",
    "team": "MIA",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "13435": {
    "name": "Joe Royer",
@@ -1128,6 +1128,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "6786": {
+   "name": "CeeDee Lamb",
+   "pos": "WR",
+   "team": "DAL",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "6801": {
    "name": "Tee Higgins",
    "pos": "WR",
@@ -1203,6 +1210,13 @@
    "pos": "QB",
    "team": "DEN",
    "injury_status": "Out",
+   "status": "Active"
+  },
+  "7588": {
+   "name": "Javonte Williams",
+   "pos": "RB",
+   "team": "DAL",
+   "injury_status": "Questionable",
    "status": "Active"
   },
   "7593": {
@@ -1400,6 +1414,13 @@
    "team": "DAL",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "8849": {
+   "name": "Tanner Conner",
+   "pos": "TE",
+   "team": "NE",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "8917": {
    "name": "KaVontae Turpin",
