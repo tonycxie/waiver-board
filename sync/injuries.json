@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T04:16:56+00:00",
+ "fetched_at": "2026-12-11T06:39:57+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -125,13 +125,6 @@
    "pos": "QB",
    "team": "NE",
    "injury_status": "Out",
-   "status": "Active"
-  },
-  "11566": {
-   "name": "Jayden Daniels",
-   "pos": "QB",
-   "team": "WAS",
-   "injury_status": "Questionable",
    "status": "Active"
   },
   "11589": {
@@ -414,6 +407,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "12547": {
+   "name": "Kyle Williams",
+   "pos": "WR",
+   "team": "NE",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "12641": {
    "name": "Jaylin Lane",
    "pos": "WR",
@@ -435,6 +435,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "12700": {
+   "name": "Gavin Bartholomew",
+   "pos": "TE",
+   "team": "MIN",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "12705": {
    "name": "Graham Mertz",
    "pos": "QB",
@@ -448,6 +455,13 @@
    "team": "DEN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "12775": {
+   "name": "Max Brosmer",
+   "pos": "QB",
+   "team": "MIN",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "12860": {
    "name": "Theo Wease Jr.",
@@ -656,7 +670,7 @@
    "name": "Barion Brown",
    "pos": "WR",
    "team": "NO",
-   "injury_status": "Doubtful",
+   "injury_status": "Out",
    "status": "Active"
   },
   "13597": {
@@ -720,6 +734,13 @@
    "pos": "TE",
    "team": "CAR",
    "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "3161": {
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "team": "MIN",
+   "injury_status": "Out",
    "status": "Active"
   },
   "3702": {
@@ -791,6 +812,13 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "4602": {
+   "name": "Robert Tonyan",
+   "pos": "TE",
+   "team": "PIT",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "4881": {
    "name": "Lamar Jackson",
@@ -890,6 +918,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "5947": {
+   "name": "Jakobi Meyers",
+   "pos": "WR",
+   "team": "JAX",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "5957": {
    "name": "Isaac Nauta",
    "pos": "TE",
@@ -960,13 +995,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "6770": {
-   "name": "Joe Burrow",
-   "pos": "QB",
-   "team": "CIN",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "6783": {
    "name": "Jerry Jeudy",
    "pos": "WR",
@@ -985,13 +1013,6 @@
    "name": "D'Andre Swift",
    "pos": "RB",
    "team": "CHI",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "6801": {
-   "name": "Tee Higgins",
-   "pos": "WR",
-   "team": "CIN",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -1051,17 +1072,24 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
+  "7531": {
+   "name": "Feleipe Franks",
+   "pos": "TE",
+   "team": "CAR",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "7536": {
+   "name": "Quintin Morris",
+   "pos": "TE",
+   "team": "JAX",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "7553": {
    "name": "Kyle Pitts Sr.",
    "pos": "TE",
    "team": "ATL",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "7562": {
-   "name": "Tutu Atwell",
-   "pos": "WR",
-   "team": "LAR",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -1093,13 +1121,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "7596": {
-   "name": "Elijah Moore",
-   "pos": "WR",
-   "team": "PHI",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "7610": {
    "name": "Trey Lance",
    "pos": "QB",
@@ -1113,6 +1134,13 @@
    "team": "BUF",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "7694": {
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "team": "CAR",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "7757": {
    "name": "Ben Skowronek",
@@ -1254,6 +1282,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "8489": {
+   "name": "Drew Ogletree",
+   "pos": "TE",
+   "team": "IND",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "8583": {
    "name": "Stone Smartt",
    "pos": "TE",
@@ -1317,10 +1352,10 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "9480": {
-   "name": "Brenton Strange",
+  "9479": {
+   "name": "Darnell Washington",
    "pos": "TE",
-   "team": "JAX",
+   "team": "PIT",
    "injury_status": "Questionable",
    "status": "Active"
   },
