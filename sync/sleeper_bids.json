@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T06:36:30+00:00",
+ "fetched_at": "2026-12-12T15:39:41+00:00",
  "leagues": {
   "1312106378013192192": {
    "name": "Seattle Seacucks",
@@ -2432,6 +2432,13 @@
     },
     {
      "week": 14,
+     "player_id": "11643",
+     "bid": 20,
+     "roster_id": 12,
+     "created": 1796976497921
+    },
+    {
+     "week": 14,
      "player_id": "13303",
      "bid": 0,
      "roster_id": 6,
@@ -3361,6 +3368,13 @@
      "bid": 0,
      "roster_id": 1,
      "created": 1796326433371
+    },
+    {
+     "week": 14,
+     "player_id": "12472",
+     "bid": 0,
+     "roster_id": 5,
+     "created": 1797050755698
     },
     {
      "week": 14,
