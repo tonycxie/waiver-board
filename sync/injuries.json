@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T06:36:30+00:00",
+ "fetched_at": "2026-12-13T05:16:29+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -187,8 +187,8 @@
    "name": "Luke McCaffrey",
    "pos": "WR",
    "team": "WAS",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "11651": {
    "name": "Isaac Guerendo",
@@ -201,8 +201,8 @@
    "name": "Tyrone Tracy Jr.",
    "pos": "RB",
    "team": "NYG",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "11716": {
    "name": "Tip Reiman",
@@ -558,7 +558,7 @@
    "name": "Seth McGowan",
    "pos": "RB",
    "team": "IND",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "13428": {
@@ -666,6 +666,13 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
+  "2750": {
+   "name": "DeAndre Carter",
+   "pos": "WR",
+   "team": "DET",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "3161": {
    "name": "Carson Wentz",
    "pos": "QB",
@@ -735,13 +742,6 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "4602": {
-   "name": "Robert Tonyan",
-   "pos": "TE",
-   "team": "PIT",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "4881": {
    "name": "Lamar Jackson",
@@ -840,13 +840,6 @@
    "team": "WAS",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "5947": {
-   "name": "Jakobi Meyers",
-   "pos": "WR",
-   "team": "JAX",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "5957": {
    "name": "Isaac Nauta",
@@ -981,13 +974,6 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
-  "7536": {
-   "name": "Quintin Morris",
-   "pos": "TE",
-   "team": "JAX",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "7553": {
    "name": "Kyle Pitts Sr.",
    "pos": "TE",
@@ -1118,8 +1104,8 @@
    "name": "Isiah Pacheco",
    "pos": "RB",
    "team": "DET",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "8206": {
    "name": "Skylar Thompson",
@@ -1209,8 +1195,8 @@
    "name": "Tank Bigsby",
    "pos": "RB",
    "team": "PHI",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "9226": {
    "name": "De'Von Achane",
@@ -1237,7 +1223,7 @@
    "name": "Parker Washington",
    "pos": "WR",
    "team": "JAX",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "9493": {
