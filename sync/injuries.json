@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T05:16:29+00:00",
+ "fetched_at": "2026-12-14T04:27:13+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -71,12 +71,26 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "11068": {
+   "name": "Mitch Tinsley",
+   "pos": "WR",
+   "team": "CIN",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "11273": {
    "name": "Ben VanSumeren",
    "pos": "RB",
    "team": "KC",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "11292": {
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "11299": {
    "name": "Zavier Scott",
@@ -91,6 +105,20 @@
    "team": "NE",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "11439": {
+   "name": "Jaleel McLaughlin",
+   "pos": "RB",
+   "team": "LAC",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "11506": {
+   "name": "Jalen Cropper",
+   "pos": "WR",
+   "team": "NO",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "11508": {
    "name": "Princeton Fant",
@@ -110,6 +138,13 @@
    "name": "Drake Maye",
    "pos": "QB",
    "team": "NE",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "11581": {
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "team": "GB",
    "injury_status": "Out",
    "status": "Active"
   },
@@ -134,11 +169,11 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "11604": {
-   "name": "Brock Bowers",
+  "11597": {
+   "name": "Theo Johnson",
    "pos": "TE",
-   "team": "LV",
-   "injury_status": "Questionable",
+   "team": "NYG",
+   "injury_status": "Out",
    "status": "Active"
   },
   "11610": {
@@ -147,6 +182,13 @@
    "team": "MIA",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "11616": {
+   "name": "Jacob Cowing",
+   "pos": "WR",
+   "team": "SF",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "11623": {
    "name": "Jordan Whittington",
@@ -161,6 +203,13 @@
    "team": "CAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "11629": {
+   "name": "Devontez Walker",
+   "pos": "WR",
+   "team": "BAL",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "11636": {
    "name": "Johnny Wilson",
@@ -197,18 +246,18 @@
    "injury_status": "PUP",
    "status": "Active"
   },
-  "11655": {
-   "name": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "team": "NYG",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "11716": {
    "name": "Tip Reiman",
    "pos": "TE",
    "team": "ARI",
    "injury_status": "PUP",
+   "status": "Active"
+  },
+  "11729": {
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "team": "DET",
+   "injury_status": "Out",
    "status": "Active"
   },
   "11895": {
@@ -246,12 +295,26 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "12477": {
+   "name": "Kurtis Rourke",
+   "pos": "QB",
+   "team": "SF",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "12480": {
    "name": "Moliki Matavao",
    "pos": "TE",
    "team": "NO",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "12483": {
+   "name": "Jack Bech",
+   "pos": "WR",
+   "team": "LV",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "12484": {
    "name": "Jayden Higgins",
@@ -278,7 +341,14 @@
    "name": "Ollie Gordon II",
    "pos": "RB",
    "team": "MIA",
-   "injury_status": "Doubtful",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "12503": {
+   "name": "Isaiah Bond",
+   "pos": "WR",
+   "team": "CLE",
+   "injury_status": "Out",
    "status": "Active"
   },
   "12505": {
@@ -299,7 +369,7 @@
    "name": "Tre' Harris",
    "pos": "WR",
    "team": "LAC",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "12512": {
@@ -350,6 +420,13 @@
    "team": "TEN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "12541": {
+   "name": "Dont'e Thornton Jr.",
+   "pos": "WR",
+   "team": "LV",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "12545": {
    "name": "Tyler Shough",
@@ -414,17 +491,24 @@
    "injury_status": "Out",
    "status": "Active"
   },
-  "12860": {
-   "name": "Theo Wease Jr.",
+  "12848": {
+   "name": "Josh Kelly",
    "pos": "WR",
-   "team": "LAC",
-   "injury_status": "Questionable",
+   "team": "HOU",
+   "injury_status": "Out",
    "status": "Active"
   },
   "12889": {
    "name": "Beaux Collins",
    "pos": "WR",
    "team": "ATL",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13011": {
+   "name": "Brennan Presley",
+   "pos": "WR",
+   "team": "LAR",
    "injury_status": "Out",
    "status": "Active"
   },
@@ -442,6 +526,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "13122": {
+   "name": "Carter Runyon",
+   "pos": "TE",
+   "team": "LV",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13173": {
    "name": "Jimmy Holiday",
    "pos": "WR",
@@ -453,6 +544,13 @@
    "name": "Carson Beck",
    "pos": "QB",
    "team": "ARI",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13275": {
+   "name": "Ty Simpson",
+   "pos": "QB",
+   "team": "LAR",
    "injury_status": "Out",
    "status": "Active"
   },
@@ -477,11 +575,39 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13296": {
+   "name": "Caleb Douglas",
+   "pos": "WR",
+   "team": "MIA",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "13301": {
    "name": "Antonio Williams",
    "pos": "WR",
    "team": "WAS",
    "injury_status": "Out",
+   "status": "Active"
+  },
+  "13302": {
+   "name": "Adam Randall",
+   "pos": "RB",
+   "team": "BAL",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13306": {
+   "name": "Taylen Green",
+   "pos": "QB",
+   "team": "CLE",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13307": {
+   "name": "Marlin Klein",
+   "pos": "TE",
+   "team": "HOU",
+   "injury_status": "Questionable",
    "status": "Active"
   },
   "13315": {
@@ -491,12 +617,26 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13329": {
+   "name": "Malik Benson",
+   "pos": "WR",
+   "team": "LV",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13342": {
    "name": "John Michael Gyllenborg",
    "pos": "TE",
    "team": "KC",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "13346": {
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "team": "CLE",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "13347": {
    "name": "Demond Claiborne",
@@ -526,6 +666,20 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13402": {
+   "name": "Skyler Bell",
+   "pos": "WR",
+   "team": "BUF",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13404": {
+   "name": "Garrett Nussmeier",
+   "pos": "QB",
+   "team": "KC",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13407": {
    "name": "Carson Towt",
    "pos": "TE",
@@ -540,12 +694,33 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13415": {
+   "name": "Haynes King",
+   "pos": "QB",
+   "team": "CAR",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13417": {
    "name": "De'Zhaun Stribling",
    "pos": "WR",
    "team": "SF",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "13418": {
+   "name": "Robert Henry Jr.",
+   "pos": "RB",
+   "team": "WAS",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13420": {
+   "name": "Bryce Lance",
+   "pos": "WR",
+   "team": "NO",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "13422": {
    "name": "Jaren Kanak",
@@ -575,6 +750,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13434": {
+   "name": "Will Kacmarek",
+   "pos": "TE",
+   "team": "MIA",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "13435": {
    "name": "Joe Royer",
    "pos": "TE",
@@ -603,12 +785,40 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "13557": {
+   "name": "Athan Kaliakmanis",
+   "pos": "QB",
+   "team": "WAS",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13577": {
+   "name": "Dallen Bentley",
+   "pos": "TE",
+   "team": "DEN",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13597": {
    "name": "Matthew Caldwell",
    "pos": "QB",
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "13602": {
+   "name": "Jack Strand",
+   "pos": "QB",
+   "team": "ATL",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13621": {
+   "name": "Dillon Bell",
+   "pos": "WR",
+   "team": "CLE",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "13712": {
    "name": "Hayden Large",
@@ -638,6 +848,13 @@
    "injury_status": null,
    "status": "Inactive"
   },
+  "1737": {
+   "name": "Case Keenum",
+   "pos": "QB",
+   "team": "CHI",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "2118": {
    "name": "Eric Ebron",
    "pos": "TE",
@@ -652,25 +869,25 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "2216": {
-   "name": "Mike Evans",
+  "2197": {
+   "name": "Brandin Cooks",
    "pos": "WR",
    "team": "SF",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "2505": {
    "name": "Darren Waller",
    "pos": "TE",
    "team": "CAR",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "2750": {
    "name": "DeAndre Carter",
    "pos": "WR",
    "team": "DET",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "3161": {
@@ -698,6 +915,13 @@
    "name": "Chris Godwin Jr.",
    "pos": "WR",
    "team": "TB",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "4046": {
+   "name": "Patrick Mahomes",
+   "pos": "QB",
+   "team": "KC",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -729,6 +953,13 @@
    "injury_status": null,
    "status": "Inactive"
   },
+  "4351": {
+   "name": "Tim Patrick",
+   "pos": "WR",
+   "team": "NYJ",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "4451": {
    "name": "Isaac Whitney",
    "pos": "WR",
@@ -742,6 +973,13 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "4464": {
+   "name": "Nick Mullens",
+   "pos": "QB",
+   "team": "SEA",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "4881": {
    "name": "Lamar Jackson",
@@ -799,13 +1037,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "5850": {
-   "name": "Josh Jacobs",
-   "pos": "RB",
-   "team": "GB",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "5854": {
    "name": "Drew Lock",
    "pos": "QB",
@@ -819,13 +1050,6 @@
    "team": "NE",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "5872": {
-   "name": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "team": "SF",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "5892": {
    "name": "David Montgomery",
@@ -862,12 +1086,40 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "6111": {
+   "name": "Jake Browning",
+   "pos": "QB",
+   "team": "LAC",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "6167": {
    "name": "Jordan Scarlett",
    "pos": "RB",
    "team": "MIA",
    "injury_status": null,
    "status": "Inactive"
+  },
+  "6185": {
+   "name": "Easton Stick",
+   "pos": "QB",
+   "team": "TB",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "6427": {
+   "name": "Ashton Dulin",
+   "pos": "WR",
+   "team": "IND",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "6451": {
+   "name": "Stephen Carlson",
+   "pos": "TE",
+   "team": "CHI",
+   "injury_status": "Doubtful",
+   "status": "Active"
   },
   "6453": {
    "name": "D.J. Montgomery",
@@ -922,7 +1174,7 @@
    "name": "D'Andre Swift",
    "pos": "RB",
    "team": "CHI",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "6826": {
@@ -960,26 +1212,19 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "7090": {
+   "name": "Darnell Mooney",
+   "pos": "WR",
+   "team": "NYG",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "7093": {
    "name": "Adrian Killins",
    "pos": "RB",
    "team": "DEN",
    "injury_status": null,
    "status": "Inactive"
-  },
-  "7531": {
-   "name": "Feleipe Franks",
-   "pos": "TE",
-   "team": "CAR",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "7553": {
-   "name": "Kyle Pitts Sr.",
-   "pos": "TE",
-   "team": "ATL",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "7567": {
    "name": "Kenny Gainwell",
@@ -988,11 +1233,32 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "7568": {
+   "name": "Brevin Jordan",
+   "pos": "TE",
+   "team": "HOU",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "7571": {
    "name": "Rashod Bateman",
    "pos": "WR",
    "team": "BAL",
-   "injury_status": "Doubtful",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "7583": {
+   "name": "Sam Ehlinger",
+   "pos": "QB",
+   "team": "DEN",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "7587": {
+   "name": "Dyami Brown",
+   "pos": "WR",
+   "team": "WAS",
+   "injury_status": "Out",
    "status": "Active"
   },
   "7588": {
@@ -1029,6 +1295,13 @@
    "team": "PIT",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "8002": {
+   "name": "Shane Buechele",
+   "pos": "QB",
+   "team": "IND",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "8107": {
    "name": "Nikola Kalinic",
@@ -1100,13 +1373,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "8205": {
-   "name": "Isiah Pacheco",
-   "pos": "RB",
-   "team": "DET",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "8206": {
    "name": "Skylar Thompson",
    "pos": "QB",
@@ -1128,6 +1394,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "8219": {
+   "name": "Jelani Woods",
+   "pos": "TE",
+   "team": "NYJ",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "8230": {
    "name": "Ty Chandler",
    "pos": "RB",
@@ -1141,13 +1414,6 @@
    "team": "CHI",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "8489": {
-   "name": "Drew Ogletree",
-   "pos": "TE",
-   "team": "IND",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "8583": {
    "name": "Stone Smartt",
@@ -1177,6 +1443,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "8861": {
+   "name": "Irvin Charles",
+   "pos": "WR",
+   "team": "SEA",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "8917": {
    "name": "KaVontae Turpin",
    "pos": "WR",
@@ -1188,14 +1461,7 @@
    "name": "Jahmyr Gibbs",
    "pos": "RB",
    "team": "DET",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "9225": {
-   "name": "Tank Bigsby",
-   "pos": "RB",
-   "team": "PHI",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "9226": {
@@ -1210,6 +1476,13 @@
    "pos": "TE",
    "team": "GB",
    "injury_status": "PUP",
+   "status": "Active"
+  },
+  "9484": {
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "team": "GB",
+   "injury_status": "Out",
    "status": "Active"
   },
   "9486": {
@@ -1232,13 +1505,6 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "9502": {
-   "name": "Tank Dell",
-   "pos": "WR",
-   "team": "HOU",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "9504": {
    "name": "Kayshon Boutte",
