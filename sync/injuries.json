@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T10:52:16+00:00",
+ "fetched_at": "2026-12-16T06:38:36+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -467,8 +467,8 @@
    "name": "Gavin Bartholomew",
    "pos": "TE",
    "team": "MIN",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "12705": {
    "name": "Graham Mertz",
@@ -483,6 +483,13 @@
    "team": "DEN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "12765": {
+   "name": "Keleki Latu",
+   "pos": "TE",
+   "team": "BUF",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "12775": {
    "name": "Max Brosmer",
@@ -531,6 +538,13 @@
    "pos": "TE",
    "team": "LV",
    "injury_status": "Out",
+   "status": "Active"
+  },
+  "13150": {
+   "name": "Darius Cooper",
+   "pos": "WR",
+   "team": "PHI",
+   "injury_status": "Questionable",
    "status": "Active"
   },
   "13173": {
@@ -623,6 +637,13 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "13321": {
+   "name": "Dan Villari",
+   "pos": "TE",
+   "team": "LAR",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "13329": {
    "name": "Malik Benson",
@@ -1174,8 +1195,8 @@
    "name": "Stephen Carlson",
    "pos": "TE",
    "team": "CHI",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "6453": {
    "name": "D.J. Montgomery",
@@ -1483,6 +1504,13 @@
    "pos": "TE",
    "team": "NO",
    "injury_status": "Out",
+   "status": "Active"
+  },
+  "8676": {
+   "name": "Rashid Shaheed",
+   "pos": "WR",
+   "team": "SEA",
+   "injury_status": "Questionable",
    "status": "Active"
   },
   "8698": {
