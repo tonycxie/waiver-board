@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T07:22:37+00:00",
+ "fetched_at": "2026-12-18T06:44:31+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -176,19 +176,19 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "11616": {
+   "name": "Jacob Cowing",
+   "pos": "WR",
+   "team": "SF",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "11623": {
    "name": "Jordan Whittington",
    "pos": "WR",
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "11625": {
-   "name": "Adonai Mitchell",
-   "pos": "WR",
-   "team": "NYJ",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "11626": {
    "name": "Xavier Legette",
@@ -295,6 +295,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "12477": {
+   "name": "Kurtis Rourke",
+   "pos": "QB",
+   "team": "SF",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "12480": {
    "name": "Moliki Matavao",
    "pos": "TE",
@@ -362,7 +369,7 @@
    "name": "Tre' Harris",
    "pos": "WR",
    "team": "LAC",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "12512": {
@@ -456,13 +463,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "12718": {
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "team": "LAR",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "12735": {
    "name": "Caleb Lohner",
    "pos": "TE",
@@ -474,7 +474,7 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "team": "BUF",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "12889": {
@@ -502,7 +502,7 @@
    "name": "Darius Cooper",
    "pos": "WR",
    "team": "PHI",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "13173": {
@@ -540,13 +540,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "13296": {
-   "name": "Caleb Douglas",
-   "pos": "WR",
-   "team": "MIA",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "13301": {
    "name": "Antonio Williams",
    "pos": "WR",
@@ -567,6 +560,13 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "13320": {
+   "name": "Zachariah Branch",
+   "pos": "WR",
+   "team": "ATL",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "13321": {
    "name": "Dan Villari",
@@ -644,13 +644,6 @@
    "team": "TEN",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "13424": {
-   "name": "Seth McGowan",
-   "pos": "RB",
-   "team": "IND",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "13429": {
    "name": "Seydou Traore",
@@ -743,17 +736,31 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "2197": {
+   "name": "Brandin Cooks",
+   "pos": "WR",
+   "team": "SF",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "2216": {
    "name": "Mike Evans",
    "pos": "WR",
    "team": "SF",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "2505": {
    "name": "Darren Waller",
    "pos": "TE",
    "team": "CAR",
+   "injury_status": "Doubtful",
+   "status": "Active"
+  },
+  "2750": {
+   "name": "DeAndre Carter",
+   "pos": "WR",
+   "team": "DET",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -771,10 +778,10 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "4046": {
-   "name": "Patrick Mahomes",
-   "pos": "QB",
-   "team": "KC",
+  "4035": {
+   "name": "Alvin Kamara",
+   "pos": "RB",
+   "team": "NO",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -791,6 +798,13 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "4147": {
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "team": "CIN",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "4219": {
    "name": "Jeremy McNichols",
@@ -845,7 +859,7 @@
    "name": "Dallas Goedert",
    "pos": "TE",
    "team": "PHI",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "5121": {
@@ -932,13 +946,6 @@
    "injury_status": null,
    "status": "Inactive"
   },
-  "5967": {
-   "name": "Tony Pollard",
-   "pos": "RB",
-   "team": "TEN",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "5973": {
    "name": "Josh Oliver",
    "pos": "TE",
@@ -960,19 +967,19 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "6111": {
+   "name": "Jake Browning",
+   "pos": "QB",
+   "team": "LAC",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "6167": {
    "name": "Jordan Scarlett",
    "pos": "RB",
    "team": "MIA",
    "injury_status": null,
    "status": "Inactive"
-  },
-  "6427": {
-   "name": "Ashton Dulin",
-   "pos": "WR",
-   "team": "IND",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "6451": {
    "name": "Stephen Carlson",
@@ -1023,6 +1030,20 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "6770": {
+   "name": "Joe Burrow",
+   "pos": "QB",
+   "team": "CIN",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "6803": {
+   "name": "Brandon Aiyuk",
+   "pos": "WR",
+   "team": "WAS",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "6826": {
    "name": "Cole Kmet",
    "pos": "TE",
@@ -1064,6 +1085,13 @@
    "team": "DEN",
    "injury_status": null,
    "status": "Inactive"
+  },
+  "7204": {
+   "name": "Reggie Gilliam",
+   "pos": "RB",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "7523": {
    "name": "Trevor Lawrence",
@@ -1114,6 +1142,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "7611": {
+   "name": "Rhamondre Stevenson",
+   "pos": "RB",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "7670": {
    "name": "Joshua Palmer",
    "pos": "WR",
@@ -1163,26 +1198,12 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "8136": {
-   "name": "Rachaad White",
-   "pos": "RB",
-   "team": "WAS",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "8142": {
    "name": "Alec Pierce",
    "pos": "WR",
    "team": "IND",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "8150": {
-   "name": "Kyren Williams",
-   "pos": "RB",
-   "team": "LAR",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "8154": {
    "name": "Brian Robinson Jr.",
@@ -1219,12 +1240,26 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
+  "8181": {
+   "name": "Connor Heyward",
+   "pos": "RB",
+   "team": "LV",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "8188": {
    "name": "Tyquan Thornton",
    "pos": "WR",
    "team": "KC",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "8205": {
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "team": "DET",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "8206": {
    "name": "Skylar Thompson",
@@ -1296,13 +1331,6 @@
    "injury_status": "Out",
    "status": "Active"
   },
-  "8861": {
-   "name": "Irvin Charles",
-   "pos": "WR",
-   "team": "SEA",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "8917": {
    "name": "KaVontae Turpin",
    "pos": "WR",
@@ -1345,19 +1373,19 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "9487": {
-   "name": "Parker Washington",
-   "pos": "WR",
-   "team": "JAX",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "9493": {
    "name": "Puka Nacua",
    "pos": "WR",
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "9501": {
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "9502": {
    "name": "Tank Dell",
@@ -1372,6 +1400,13 @@
    "team": "TEN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "9753": {
+   "name": "Zach Charbonnet",
+   "pos": "RB",
+   "team": "SEA",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "9997": {
    "name": "Zay Flowers",
