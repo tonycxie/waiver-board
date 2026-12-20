@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T06:26:46+00:00",
+ "fetched_at": "2026-12-20T06:34:04+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -19,8 +19,8 @@
    "name": "Will Mallory",
    "pos": "TE",
    "team": "IND",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "10222": {
    "name": "Jayden Reed",
@@ -85,19 +85,19 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "11506": {
-   "name": "Jalen Cropper",
-   "pos": "WR",
-   "team": "NO",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "11508": {
    "name": "Princeton Fant",
    "pos": "TE",
    "team": "DAL",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "11557": {
+   "name": "Joe Milton",
+   "pos": "QB",
+   "team": "PHI",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "11559": {
    "name": "Michael Penix Jr.",
@@ -111,6 +111,13 @@
    "pos": "QB",
    "team": "NE",
    "injury_status": "Out",
+   "status": "Active"
+  },
+  "11577": {
+   "name": "Will Shipley",
+   "pos": "RB",
+   "team": "PHI",
+   "injury_status": "Questionable",
    "status": "Active"
   },
   "11584": {
@@ -173,8 +180,8 @@
    "name": "Devontez Walker",
    "pos": "WR",
    "team": "BAL",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "11636": {
    "name": "Johnny Wilson",
@@ -505,6 +512,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "13335": {
+   "name": "Cole Payton",
+   "pos": "QB",
+   "team": "PHI",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13342": {
    "name": "John Michael Gyllenborg",
    "pos": "TE",
@@ -547,6 +561,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13402": {
+   "name": "Skyler Bell",
+   "pos": "WR",
+   "team": "BUF",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13407": {
    "name": "Carson Towt",
    "pos": "TE",
@@ -567,13 +588,6 @@
    "team": "SF",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "13419": {
-   "name": "Jaydn Ott",
-   "pos": "RB",
-   "team": "KC",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "13422": {
    "name": "Jaren Kanak",
@@ -624,13 +638,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "13712": {
-   "name": "Hayden Large",
-   "pos": "TE",
-   "team": "CHI",
-   "injury_status": "IR",
-   "status": "Inactive"
-  },
   "13890": {
    "name": "Michael Briscoe",
    "pos": "WR",
@@ -651,6 +658,13 @@
    "team": "NYG",
    "injury_status": null,
    "status": "Inactive"
+  },
+  "1737": {
+   "name": "Case Keenum",
+   "pos": "QB",
+   "team": "CHI",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "2118": {
    "name": "Eric Ebron",
@@ -691,7 +705,7 @@
    "name": "DeAndre Carter",
    "pos": "WR",
    "team": "DET",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "3702": {
@@ -756,6 +770,20 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "4464": {
+   "name": "Nick Mullens",
+   "pos": "QB",
+   "team": "SEA",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "4866": {
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "team": "PHI",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "4881": {
    "name": "Lamar Jackson",
@@ -960,6 +988,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "6918": {
+   "name": "Salvon Ahmed",
+   "pos": "RB",
+   "team": "CHI",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "6992": {
    "name": "Michael Warren",
    "pos": "RB",
@@ -988,13 +1023,6 @@
    "injury_status": null,
    "status": "Inactive"
   },
-  "7204": {
-   "name": "Reggie Gilliam",
-   "pos": "RB",
-   "team": "NE",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "7523": {
    "name": "Trevor Lawrence",
    "pos": "QB",
@@ -1002,12 +1030,19 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "7525": {
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "team": "PHI",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "7531": {
    "name": "Feleipe Franks",
    "pos": "TE",
    "team": "CAR",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "7567": {
    "name": "Kenny Gainwell",
@@ -1020,8 +1055,8 @@
    "name": "Dyami Brown",
    "pos": "WR",
    "team": "WAS",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "7593": {
    "name": "Trey Sermon",
@@ -1036,13 +1071,6 @@
    "team": "LAC",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "7611": {
-   "name": "Rhamondre Stevenson",
-   "pos": "RB",
-   "team": "NE",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "7670": {
    "name": "Joshua Palmer",
@@ -1093,19 +1121,12 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "8154": {
-   "name": "Brian Robinson Jr.",
-   "pos": "RB",
-   "team": "ATL",
-   "injury_status": "IR",
-   "status": "Inactive"
-  },
   "8161": {
    "name": "Malik Willis",
    "pos": "QB",
    "team": "MIA",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "8168": {
    "name": "Skyy Moore",
@@ -1265,7 +1286,7 @@
    "name": "Zach Charbonnet",
    "pos": "RB",
    "team": "SEA",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   }
  }
