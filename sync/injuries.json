@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T07:21:21+00:00",
+ "fetched_at": "2026-12-22T07:37:00+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -14,6 +14,13 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "10218": {
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
+   "team": "HOU",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "10220": {
    "name": "Will Mallory",
@@ -70,13 +77,6 @@
    "team": "KC",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "11292": {
-   "name": "Tommy DeVito",
-   "pos": "QB",
-   "team": "NE",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "11299": {
    "name": "Zavier Scott",
@@ -285,7 +285,7 @@
    "name": "Kameron Johnson",
    "pos": "WR",
    "team": "TB",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "12048": {
@@ -673,6 +673,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13349": {
+   "name": "Eli Stowers",
+   "pos": "TE",
+   "team": "PHI",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "13353": {
    "name": "Chris Brazzell II",
    "pos": "WR",
@@ -705,6 +712,13 @@
    "name": "Jam Miller",
    "pos": "RB",
    "team": "ATL",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13404": {
+   "name": "Garrett Nussmeier",
+   "pos": "QB",
+   "team": "KC",
    "injury_status": "Out",
    "status": "Active"
   },
@@ -1048,7 +1062,7 @@
    "name": "Mason Rudolph",
    "pos": "QB",
    "team": "PIT",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "5008": {
@@ -1310,6 +1324,13 @@
    "injury_status": null,
    "status": "Inactive"
   },
+  "7204": {
+   "name": "Reggie Gilliam",
+   "pos": "RB",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "7523": {
    "name": "Trevor Lawrence",
    "pos": "QB",
@@ -1428,6 +1449,13 @@
    "team": "TEN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "8135": {
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "team": "WAS",
+   "injury_status": "Doubtful",
+   "status": "Active"
   },
   "8142": {
    "name": "Alec Pierce",
@@ -1576,10 +1604,10 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "9501": {
-   "name": "DeMario Douglas",
+  "9502": {
+   "name": "Tank Dell",
    "pos": "WR",
-   "team": "NE",
+   "team": "HOU",
    "injury_status": "Questionable",
    "status": "Active"
   },
