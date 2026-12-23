@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T07:37:00+00:00",
+ "fetched_at": "2026-12-23T07:21:15+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -617,6 +617,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "13301": {
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "team": "WAS",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "13302": {
    "name": "Adam Randall",
    "pos": "RB",
@@ -813,6 +820,13 @@
    "injury_status": null,
    "status": "Inactive"
   },
+  "13477": {
+   "name": "Colbie Young",
+   "pos": "WR",
+   "team": "CIN",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "13491": {
    "name": "Kaden Wetjen",
    "pos": "WR",
@@ -939,6 +953,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "2449": {
+   "name": "Stefon Diggs",
+   "pos": "WR",
+   "team": "WAS",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "2505": {
    "name": "Darren Waller",
    "pos": "TE",
@@ -994,6 +1015,20 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "4147": {
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "team": "CIN",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "4199": {
+   "name": "Aaron Jones Sr.",
+   "pos": "RB",
+   "team": "MIN",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "4219": {
    "name": "Jeremy McNichols",
@@ -1106,6 +1141,13 @@
    "team": "CIN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "5844": {
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "team": "MIN",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "5850": {
    "name": "Josh Jacobs",
@@ -1268,10 +1310,24 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "6770": {
+   "name": "Joe Burrow",
+   "pos": "QB",
+   "team": "CIN",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "6798": {
    "name": "Jalen Reagor",
    "pos": "WR",
    "team": "MIA",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "6803": {
+   "name": "Brandon Aiyuk",
+   "pos": "WR",
+   "team": "WAS",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -1365,6 +1421,13 @@
    "team": "TB",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "7571": {
+   "name": "Rashod Bateman",
+   "pos": "WR",
+   "team": "BAL",
+   "injury_status": "NA",
+   "status": "Active"
   },
   "7583": {
    "name": "Sam Ehlinger",
@@ -1464,6 +1527,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "8167": {
+   "name": "Christian Watson",
+   "pos": "WR",
+   "team": "GB",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "8188": {
    "name": "Tyquan Thornton",
    "pos": "WR",
@@ -1510,8 +1580,8 @@
    "name": "Teagan Quitoriano",
    "pos": "TE",
    "team": "ARI",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "8230": {
    "name": "Ty Chandler",
