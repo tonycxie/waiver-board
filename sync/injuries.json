@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T07:29:53+00:00",
+ "fetched_at": "2026-12-25T07:44:02+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -14,13 +14,6 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "10219": {
-   "name": "Chris Rodriguez Jr.",
-   "pos": "RB",
-   "team": "JAX",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "10220": {
    "name": "Will Mallory",
@@ -155,13 +148,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "11604": {
-   "name": "Brock Bowers",
-   "pos": "TE",
-   "team": "LV",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "11610": {
    "name": "Malik Washington",
    "pos": "WR",
@@ -218,6 +204,13 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
+  "11646": {
+   "name": "Jalen Coker",
+   "pos": "WR",
+   "team": "CAR",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "11647": {
    "name": "Kimani Vidal",
    "pos": "RB",
@@ -251,13 +244,6 @@
    "pos": "TE",
    "team": "ARI",
    "injury_status": "PUP",
-   "status": "Active"
-  },
-  "11762": {
-   "name": "Anthony Gould",
-   "pos": "WR",
-   "team": "IND",
-   "injury_status": "Questionable",
    "status": "Active"
   },
   "11895": {
@@ -301,6 +287,13 @@
    "team": "KC",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "12474": {
+   "name": "Woody Marks",
+   "pos": "RB",
+   "team": "HOU",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "12480": {
    "name": "Moliki Matavao",
@@ -467,7 +460,7 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "team": "BUF",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "13047": {
@@ -512,13 +505,6 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
-  "13281": {
-   "name": "Jordyn Tyson",
-   "pos": "WR",
-   "team": "NO",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "13286": {
    "name": "Jadarian Price",
    "pos": "RB",
@@ -530,20 +516,13 @@
    "name": "Jeremiyah Love",
    "pos": "RB",
    "team": "ARI",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "13298": {
    "name": "KC Concepcion Jr.",
    "pos": "WR",
    "team": "CLE",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "13301": {
-   "name": "Antonio Williams",
-   "pos": "WR",
-   "team": "WAS",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -729,17 +708,17 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
-  "2449": {
-   "name": "Stefon Diggs",
-   "pos": "WR",
-   "team": "WAS",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "2505": {
    "name": "Darren Waller",
    "pos": "TE",
    "team": "CAR",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "3048": {
+   "name": "Chris Manhertz",
+   "pos": "TE",
+   "team": "NYG",
    "injury_status": "Questionable",
    "status": "Active"
   },
@@ -757,13 +736,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "4033": {
-   "name": "David Njoku",
-   "pos": "TE",
-   "team": "LAC",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "4054": {
    "name": "Mo Alie-Cox",
    "pos": "TE",
@@ -777,20 +749,6 @@
    "team": "ARI",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "4147": {
-   "name": "Samaje Perine",
-   "pos": "RB",
-   "team": "CIN",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
-  "4199": {
-   "name": "Aaron Jones Sr.",
-   "pos": "RB",
-   "team": "MIN",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "4219": {
    "name": "Jeremy McNichols",
@@ -883,13 +841,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "5850": {
-   "name": "Josh Jacobs",
-   "pos": "RB",
-   "team": "GB",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "5854": {
    "name": "Drew Lock",
    "pos": "QB",
@@ -960,13 +911,6 @@
    "injury_status": null,
    "status": "Inactive"
   },
-  "6271": {
-   "name": "Olamide Zaccheaus",
-   "pos": "WR",
-   "team": "ATL",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "6451": {
    "name": "Stephen Carlson",
    "pos": "TE",
@@ -1016,18 +960,11 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "6770": {
-   "name": "Joe Burrow",
-   "pos": "QB",
-   "team": "CIN",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "6798": {
    "name": "Jalen Reagor",
    "pos": "WR",
    "team": "MIA",
-   "injury_status": "Questionable",
+   "injury_status": "Doubtful",
    "status": "Active"
   },
   "6803": {
@@ -1084,13 +1021,6 @@
    "pos": "RB",
    "team": "NE",
    "injury_status": "Doubtful",
-   "status": "Active"
-  },
-  "7523": {
-   "name": "Trevor Lawrence",
-   "pos": "QB",
-   "team": "JAX",
-   "injury_status": "Questionable",
    "status": "Active"
   },
   "7531": {
@@ -1216,7 +1146,7 @@
    "name": "Treylon Burks",
    "pos": "WR",
    "team": "WAS",
-   "injury_status": "Doubtful",
+   "injury_status": "Out",
    "status": "Active"
   },
   "8142": {
@@ -1233,11 +1163,11 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
-  "8167": {
-   "name": "Christian Watson",
-   "pos": "WR",
-   "team": "GB",
-   "injury_status": "Questionable",
+  "8177": {
+   "name": "Grant Calcaterra",
+   "pos": "TE",
+   "team": "PHI",
+   "injury_status": "Out",
    "status": "Active"
   },
   "8188": {
@@ -1380,18 +1310,11 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "9501": {
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "team": "NE",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "9502": {
    "name": "Tank Dell",
    "pos": "WR",
    "team": "HOU",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "9508": {
@@ -1412,7 +1335,7 @@
    "name": "Zach Charbonnet",
    "pos": "RB",
    "team": "SEA",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   }
  }
