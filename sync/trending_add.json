@@ -1,246 +1,246 @@
 {
- "fetched_at": "2026-12-25T19:21:39+00:00",
+ "fetched_at": "2026-12-26T07:22:02+00:00",
  "lookback_hours": 48,
  "players": [
   {
-   "count": 1359043,
-   "player_id": "9225"
-  },
-  {
-   "count": 666594,
-   "player_id": "11435"
-  },
-  {
-   "count": 580520,
-   "player_id": "NO"
-  },
-  {
-   "count": 410682,
+   "count": 872148,
    "player_id": "8154"
   },
   {
-   "count": 366208,
-   "player_id": "13269"
+   "count": 669207,
+   "player_id": "9225"
   },
   {
-   "count": 343420,
-   "player_id": "12502"
+   "count": 534978,
+   "player_id": "11435"
   },
   {
-   "count": 331659,
-   "player_id": "9506"
+   "count": 390190,
+   "player_id": "NO"
   },
   {
-   "count": 247464,
-   "player_id": "DET"
-  },
-  {
-   "count": 216776,
-   "player_id": "11653"
-  },
-  {
-   "count": 206288,
-   "player_id": "11562"
-  },
-  {
-   "count": 205044,
+   "count": 315928,
    "player_id": "12499"
   },
   {
-   "count": 194315,
-   "player_id": "6083"
+   "count": 272979,
+   "player_id": "12502"
   },
   {
-   "count": 173763,
-   "player_id": "5995"
+   "count": 255776,
+   "player_id": "13269"
   },
   {
-   "count": 161444,
-   "player_id": "7694"
+   "count": 249246,
+   "player_id": "9506"
   },
   {
-   "count": 160880,
+   "count": 231392,
    "player_id": "12535"
   },
   {
-   "count": 150504,
+   "count": 191616,
+   "player_id": "11653"
+  },
+  {
+   "count": 180801,
+   "player_id": "DET"
+  },
+  {
+   "count": 160192,
+   "player_id": "11562"
+  },
+  {
+   "count": 144144,
+   "player_id": "5995"
+  },
+  {
+   "count": 130100,
+   "player_id": "6083"
+  },
+  {
+   "count": 126024,
    "player_id": "12492"
   },
   {
-   "count": 145065,
-   "player_id": "HOU"
+   "count": 117956,
+   "player_id": "7694"
   },
   {
-   "count": 123813,
-   "player_id": "BAL"
-  },
-  {
-   "count": 119142,
-   "player_id": "9480"
-  },
-  {
-   "count": 105462,
-   "player_id": "9754"
-  },
-  {
-   "count": 103448,
-   "player_id": "11539"
-  },
-  {
-   "count": 100136,
+   "count": 116264,
    "player_id": "13296"
   },
   {
-   "count": 94935,
-   "player_id": "TB"
-  },
-  {
-   "count": 83025,
-   "player_id": "2747"
-  },
-  {
-   "count": 81968,
-   "player_id": "4147"
-  },
-  {
-   "count": 81925,
-   "player_id": "12511"
-  },
-  {
-   "count": 79424,
-   "player_id": "9230"
-  },
-  {
-   "count": 76383,
-   "player_id": "9756"
-  },
-  {
-   "count": 74552,
-   "player_id": "12520"
-  },
-  {
-   "count": 74030,
-   "player_id": "7021"
-  },
-  {
-   "count": 70688,
-   "player_id": "6650"
-  },
-  {
-   "count": 70651,
-   "player_id": "NE"
-  },
-  {
-   "count": 70109,
+   "count": 105299,
    "player_id": "4018"
   },
   {
-   "count": 66269,
-   "player_id": "11533"
+   "count": 102370,
+   "player_id": "12520"
   },
   {
-   "count": 58644,
-   "player_id": "8134"
+   "count": 99610,
+   "player_id": "9754"
   },
   {
-   "count": 56692,
-   "player_id": "11576"
+   "count": 93510,
+   "player_id": "TB"
   },
   {
-   "count": 48942,
-   "player_id": "12718"
+   "count": 92574,
+   "player_id": "9480"
   },
   {
-   "count": 48754,
-   "player_id": "7002"
+   "count": 92229,
+   "player_id": "BAL"
   },
   {
-   "count": 48558,
-   "player_id": "10213"
+   "count": 89361,
+   "player_id": "8119"
   },
   {
-   "count": 47560,
-   "player_id": "5119"
+   "count": 79332,
+   "player_id": "4147"
   },
   {
-   "count": 44871,
-   "player_id": "11579"
+   "count": 78560,
+   "player_id": "11539"
   },
   {
-   "count": 44701,
-   "player_id": "LAC"
+   "count": 72837,
+   "player_id": "9756"
   },
   {
-   "count": 43192,
-   "player_id": "6828"
+   "count": 67985,
+   "player_id": "HOU"
   },
   {
-   "count": 40575,
-   "player_id": "3214"
+   "count": 66565,
+   "player_id": "7021"
   },
   {
-   "count": 40064,
-   "player_id": "13424"
-  },
-  {
-   "count": 40033,
-   "player_id": "CLE"
-  },
-  {
-   "count": 39624,
+   "count": 66516,
    "player_id": "1479"
   },
   {
-   "count": 39372,
-   "player_id": "12517"
+   "count": 65515,
+   "player_id": "2747"
   },
   {
-   "count": 39068,
-   "player_id": "NYJ"
+   "count": 61623,
+   "player_id": "8134"
   },
   {
-   "count": 37702,
-   "player_id": "13421"
+   "count": 57924,
+   "player_id": "12718"
   },
   {
-   "count": 35872,
-   "player_id": "1166"
+   "count": 57208,
+   "player_id": "6650"
   },
   {
-   "count": 30905,
-   "player_id": "8161"
+   "count": 55671,
+   "player_id": "NE"
   },
   {
-   "count": 29995,
-   "player_id": "7042"
+   "count": 53718,
+   "player_id": "12482"
   },
   {
-   "count": 29424,
-   "player_id": "7543"
+   "count": 53540,
+   "player_id": "12511"
   },
   {
-   "count": 28073,
-   "player_id": "CAR"
+   "count": 53394,
+   "player_id": "10213"
   },
   {
-   "count": 27020,
+   "count": 53088,
+   "player_id": "11533"
+  },
+  {
+   "count": 45456,
+   "player_id": "11576"
+  },
+  {
+   "count": 42096,
+   "player_id": "11579"
+  },
+  {
+   "count": 40397,
    "player_id": "7553"
   },
   {
-   "count": 26375,
-   "player_id": "MIN"
+   "count": 38152,
+   "player_id": "9230"
   },
   {
-   "count": 26090,
+   "count": 36700,
+   "player_id": "5119"
+  },
+  {
+   "count": 35385,
+   "player_id": "CLE"
+  },
+  {
+   "count": 35078,
+   "player_id": "7002"
+  },
+  {
+   "count": 34824,
+   "player_id": "13424"
+  },
+  {
+   "count": 34317,
+   "player_id": "LAC"
+  },
+  {
+   "count": 32662,
+   "player_id": "NYJ"
+  },
+  {
+   "count": 30720,
+   "player_id": "6828"
+  },
+  {
+   "count": 30315,
+   "player_id": "3214"
+  },
+  {
+   "count": 29736,
+   "player_id": "12787"
+  },
+  {
+   "count": 29324,
    "player_id": "11655"
   },
   {
-   "count": 25245,
-   "player_id": "12961"
+   "count": 28722,
+   "player_id": "7543"
   },
   {
-   "count": 23526,
-   "player_id": "12787"
+   "count": 28616,
+   "player_id": "1166"
+  },
+  {
+   "count": 26388,
+   "player_id": "7608"
+  },
+  {
+   "count": 26313,
+   "player_id": "13421"
+  },
+  {
+   "count": 25644,
+   "player_id": "12517"
+  },
+  {
+   "count": 23919,
+   "player_id": "8161"
+  },
+  {
+   "count": 22835,
+   "player_id": "13285"
   }
  ]
 }
