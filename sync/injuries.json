@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T07:22:02+00:00",
+ "fetched_at": "2026-12-27T07:22:26+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -246,6 +246,13 @@
    "injury_status": "PUP",
    "status": "Active"
   },
+  "11911": {
+   "name": "Jeshaun Jones",
+   "pos": "WR",
+   "team": "MIN",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "11994": {
    "name": "Kameron Johnson",
    "pos": "WR",
@@ -442,6 +449,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "12775": {
+   "name": "Max Brosmer",
+   "pos": "QB",
+   "team": "MIN",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13011": {
    "name": "Brennan Presley",
    "pos": "WR",
@@ -582,6 +596,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13418": {
+   "name": "Robert Henry Jr.",
+   "pos": "RB",
+   "team": "WAS",
+   "injury_status": "Out",
+   "status": "Active"
+  },
   "13422": {
    "name": "Jaren Kanak",
    "pos": "TE",
@@ -621,13 +642,20 @@
    "name": "Colbie Young",
    "pos": "WR",
    "team": "CIN",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "13533": {
    "name": "Barion Brown",
    "pos": "WR",
    "team": "NO",
+   "injury_status": "Out",
+   "status": "Active"
+  },
+  "13557": {
+   "name": "Athan Kaliakmanis",
+   "pos": "QB",
+   "team": "WAS",
    "injury_status": "Out",
    "status": "Active"
   },
@@ -649,8 +677,8 @@
    "name": "Camden Brown",
    "pos": "WR",
    "team": "DAL",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "13890": {
    "name": "Michael Briscoe",
@@ -708,11 +736,11 @@
    "injury_status": "Doubtful",
    "status": "Active"
   },
-  "3048": {
-   "name": "Chris Manhertz",
-   "pos": "TE",
-   "team": "NYG",
-   "injury_status": "Questionable",
+  "3161": {
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "team": "MIN",
+   "injury_status": "Out",
    "status": "Active"
   },
   "3702": {
@@ -985,7 +1013,7 @@
    "name": "Brandon Aiyuk",
    "pos": "WR",
    "team": "WAS",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "6826": {
@@ -1027,7 +1055,7 @@
    "name": "Darnell Mooney",
    "pos": "WR",
    "team": "NYG",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "7093": {
@@ -1041,8 +1069,8 @@
    "name": "Reggie Gilliam",
    "pos": "RB",
    "team": "NE",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "7531": {
    "name": "Feleipe Franks",
@@ -1097,7 +1125,7 @@
    "name": "Pat Freiermuth",
    "pos": "TE",
    "team": "PIT",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "7610": {
@@ -1127,6 +1155,13 @@
    "team": "PIT",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "8002": {
+   "name": "Shane Buechele",
+   "pos": "QB",
+   "team": "IND",
+   "injury_status": "Out",
+   "status": "Active"
   },
   "8107": {
    "name": "Nikola Kalinic",
@@ -1216,8 +1251,8 @@
    "name": "Tyler Goodson",
    "pos": "RB",
    "team": "DAL",
-   "injury_status": "IR",
-   "status": "Inactive"
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "8214": {
    "name": "Cole Turner",
@@ -1286,7 +1321,7 @@
    "name": "Chase Brown",
    "pos": "RB",
    "team": "CIN",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "9226": {
@@ -1295,6 +1330,13 @@
    "team": "MIA",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "9229": {
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "team": "IND",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "9481": {
    "name": "Luke Musgrave",
