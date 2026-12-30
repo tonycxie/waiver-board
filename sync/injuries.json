@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T08:25:42+00:00",
+ "fetched_at": "2026-12-30T08:00:06+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -14,6 +14,13 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "10219": {
+   "name": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "team": "JAX",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "10220": {
    "name": "Will Mallory",
@@ -71,13 +78,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "11186": {
-   "name": "Carlos Washington Jr.",
-   "pos": "RB",
-   "team": "MIA",
-   "injury_status": "Out",
-   "status": "Active"
-  },
   "11273": {
    "name": "Ben VanSumeren",
    "pos": "RB",
@@ -131,7 +131,7 @@
    "name": "J.J. McCarthy",
    "pos": "QB",
    "team": "NYG",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "11577": {
@@ -182,6 +182,13 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "11624": {
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "team": "KC",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "11626": {
    "name": "Xavier Legette",
@@ -285,6 +292,13 @@
    "name": "British Brooks",
    "pos": "RB",
    "team": "HOU",
+   "injury_status": "IR",
+   "status": "Inactive"
+  },
+  "12357": {
+   "name": "David Martin-Robinson",
+   "pos": "TE",
+   "team": "TEN",
    "injury_status": "IR",
    "status": "Inactive"
   },
@@ -883,6 +897,13 @@
    "injury_status": "Out",
    "status": "Active"
   },
+  "2449": {
+   "name": "Stefon Diggs",
+   "pos": "WR",
+   "team": "WAS",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "2505": {
    "name": "Darren Waller",
    "pos": "TE",
@@ -1419,7 +1440,7 @@
    "name": "Malik Willis",
    "pos": "QB",
    "team": "MIA",
-   "injury_status": "Out",
+   "injury_status": "IR",
    "status": "Inactive"
   },
   "8177": {
@@ -1566,8 +1587,8 @@
    "name": "Michael Mayer",
    "pos": "TE",
    "team": "LV",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "9484": {
    "name": "Tucker Kraft",
