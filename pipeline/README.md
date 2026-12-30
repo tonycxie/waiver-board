@@ -56,7 +56,7 @@ Shared rules for every agent:
   - Sharp Football Analysis: use the dedicated `/fantasy/nfl-waiver-wire-pickups-week-N-2026/` article, and cache-bust the weekly page.
 - **Agent C** writes `footballguys.json`, `dynastynerds.json`, `ftn.json` and `rotowire.json` in `sources/`, plus `dynastynerds_faab.json` and `squawk_faab.json` in `faab/`:
   - **Footballguys:** "Top Waiver Wire Pickups of Week N" at `/article/2026-email-feature-top-waiver-wire-pickups-weekNN`, with ranking_type "unranked".
-  - **Dynasty Nerds:** `/waiver-wire/week-N-waiver-wire-2026/`. QB bids go only in the sf_ fields. ranking_type is "unranked": it lists players alphabetically within each position.
+  - **Dynasty Nerds:** don't guess the article address. Follow the 2026 Week N link from `https://www.dynastynerds.com/waiver-wire/` or `https://www.dynastynerds.com/author/mwarno/`; if there is none, it wasn't published. QB bids go only in the sf_ fields. ranking_type is "unranked": it lists players alphabetically within each position.
   - **FTN**
   - **RotoWire:** the main column.
   - **Fantasy Squawk:** `https://fantasysquawk.com/waiver-wire/2026/week-N`, with budget_basis "remaining". QB superflex ranges go in the sf_ fields.
