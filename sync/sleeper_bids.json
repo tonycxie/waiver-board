@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T08:00:06+00:00",
+ "fetched_at": "2026-12-30T23:48:38+00:00",
  "leagues": {
   "1312106378013192192": {
    "name": "Seattle Seacucks",
@@ -1682,6 +1682,69 @@
     },
     {
      "week": 16,
+     "player_id": "11729",
+     "bid": 0,
+     "roster_id": 2,
+     "created": 1798590024685
+    },
+    {
+     "week": 16,
+     "player_id": "2306",
+     "bid": 0,
+     "roster_id": 2,
+     "created": 1798589962938
+    },
+    {
+     "week": 16,
+     "player_id": "BUF",
+     "bid": 0,
+     "roster_id": 2,
+     "created": 1798589920157
+    },
+    {
+     "week": 16,
+     "player_id": "12718",
+     "bid": 0,
+     "roster_id": 7,
+     "created": 1798568406291
+    },
+    {
+     "week": 16,
+     "player_id": "CLE",
+     "bid": 0,
+     "roster_id": 7,
+     "created": 1798568395577
+    },
+    {
+     "week": 16,
+     "player_id": "13275",
+     "bid": 0,
+     "roster_id": 1,
+     "created": 1798564865903
+    },
+    {
+     "week": 16,
+     "player_id": "11579",
+     "bid": 0,
+     "roster_id": 1,
+     "created": 1798564688327
+    },
+    {
+     "week": 16,
+     "player_id": "13289",
+     "bid": 0,
+     "roster_id": 3,
+     "created": 1798436027716
+    },
+    {
+     "week": 16,
+     "player_id": "13303",
+     "bid": 0,
+     "roster_id": 3,
+     "created": 1798436014096
+    },
+    {
+     "week": 16,
      "player_id": "4018",
      "bid": 0,
      "roster_id": 7,
@@ -2674,6 +2737,48 @@
      "bid": 0,
      "roster_id": 1,
      "created": 1797956608408
+    },
+    {
+     "week": 16,
+     "player_id": "11199",
+     "bid": 22,
+     "roster_id": 5,
+     "created": 1798589787386
+    },
+    {
+     "week": 16,
+     "player_id": "11729",
+     "bid": 24,
+     "roster_id": 5,
+     "created": 1798589781178
+    },
+    {
+     "week": 16,
+     "player_id": "11593",
+     "bid": 26,
+     "roster_id": 5,
+     "created": 1798589760141
+    },
+    {
+     "week": 16,
+     "player_id": "2306",
+     "bid": 28,
+     "roster_id": 5,
+     "created": 1798589728239
+    },
+    {
+     "week": 16,
+     "player_id": "6001",
+     "bid": 0,
+     "roster_id": 1,
+     "created": 1798562238583
+    },
+    {
+     "week": 16,
+     "player_id": "12494",
+     "bid": 0,
+     "roster_id": 1,
+     "created": 1798562220354
     }
    ]
   },
@@ -3648,6 +3753,13 @@
      "bid": 0,
      "roster_id": 5,
      "created": 1797549562141
+    },
+    {
+     "week": 16,
+     "player_id": "2306",
+     "bid": 100,
+     "roster_id": 5,
+     "created": 1798617664982
     },
     {
      "week": 16,
