@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T08:00:09+00:00",
+ "fetched_at": "2027-01-01T08:31:30+00:00",
  "players": {
   "10212": {
    "name": "Josh Whyle",
@@ -33,8 +33,8 @@
    "name": "Jonathan Mingo",
    "pos": "WR",
    "team": "DAL",
-   "injury_status": "Out",
-   "status": "Active"
+   "injury_status": "IR",
+   "status": "Inactive"
   },
   "10228": {
    "name": "Charlie Jones",
@@ -75,7 +75,7 @@
    "name": "Luke Schoonmaker",
    "pos": "TE",
    "team": "DAL",
-   "injury_status": "Out",
+   "injury_status": "IR",
    "status": "Inactive"
   },
   "11034": {
@@ -106,19 +106,19 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "11320": {
+   "name": "Nikko Remigio",
+   "pos": "WR",
+   "team": "HOU",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "11371": {
    "name": "Julian Hill",
    "pos": "TE",
    "team": "NE",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "11435": {
-   "name": "Emanuel Wilson",
-   "pos": "RB",
-   "team": "SEA",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "11508": {
    "name": "Princeton Fant",
@@ -215,7 +215,7 @@
    "name": "Xavier Worthy",
    "pos": "WR",
    "team": "KC",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "11626": {
@@ -236,7 +236,7 @@
    "name": "Brian Thomas Jr.",
    "pos": "WR",
    "team": "JAX",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "11636": {
@@ -337,6 +337,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "12474": {
+   "name": "Woody Marks",
+   "pos": "RB",
+   "team": "HOU",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "12480": {
    "name": "Moliki Matavao",
    "pos": "TE",
@@ -357,13 +364,6 @@
    "team": "LAR",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "12495": {
-   "name": "Ollie Gordon II",
-   "pos": "RB",
-   "team": "MIA",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "12505": {
    "name": "Jalen Royals",
@@ -441,6 +441,13 @@
    "team": "NO",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "12547": {
+   "name": "Kyle Williams",
+   "pos": "WR",
+   "team": "NE",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "12641": {
    "name": "Jaylin Lane",
@@ -533,13 +540,6 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
-  "13299": {
-   "name": "Nate Boerkircher",
-   "pos": "TE",
-   "team": "JAX",
-   "injury_status": "Questionable",
-   "status": "Active"
-  },
   "13305": {
    "name": "Mike Washington Jr.",
    "pos": "RB",
@@ -582,6 +582,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "13346": {
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "team": "CLE",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
   "13347": {
    "name": "Demond Claiborne",
    "pos": "RB",
@@ -609,13 +616,6 @@
    "team": "KC",
    "injury_status": "IR",
    "status": "Inactive"
-  },
-  "13394": {
-   "name": "Josh Cameron",
-   "pos": "WR",
-   "team": "JAX",
-   "injury_status": "Questionable",
-   "status": "Active"
   },
   "13407": {
    "name": "Carson Towt",
@@ -771,6 +771,13 @@
    "injury_status": "IR",
    "status": "Inactive"
   },
+  "4034": {
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "team": "SF",
+   "injury_status": "Doubtful",
+   "status": "Active"
+  },
   "4054": {
    "name": "Mo Alie-Cox",
    "pos": "TE",
@@ -896,6 +903,13 @@
    "team": "CIN",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "5850": {
+   "name": "Josh Jacobs",
+   "pos": "RB",
+   "team": "GB",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "5854": {
    "name": "Drew Lock",
@@ -1030,11 +1044,11 @@
    "injury_status": "Questionable",
    "status": "Active"
   },
-  "6798": {
-   "name": "Jalen Reagor",
+  "6803": {
+   "name": "Brandon Aiyuk",
    "pos": "WR",
-   "team": "MIA",
-   "injury_status": "Questionable",
+   "team": "WAS",
+   "injury_status": "Out",
    "status": "Active"
   },
   "6826": {
@@ -1078,6 +1092,13 @@
    "team": "BAL",
    "injury_status": "IR",
    "status": "Inactive"
+  },
+  "7090": {
+   "name": "Darnell Mooney",
+   "pos": "WR",
+   "team": "NYG",
+   "injury_status": "Questionable",
+   "status": "Active"
   },
   "7093": {
    "name": "Adrian Killins",
@@ -1223,7 +1244,7 @@
    "name": "Treylon Burks",
    "pos": "WR",
    "team": "WAS",
-   "injury_status": "Questionable",
+   "injury_status": "Out",
    "status": "Active"
   },
   "8142": {
@@ -1321,6 +1342,13 @@
    "name": "Irvin Charles",
    "pos": "WR",
    "team": "SEA",
+   "injury_status": "Questionable",
+   "status": "Active"
+  },
+  "9221": {
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
    "injury_status": "Questionable",
    "status": "Active"
   },
